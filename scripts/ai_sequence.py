@@ -31,7 +31,7 @@ def write_reply(
 
 
 sample_text = """
-hello
+two words
 """
 
 if __name__ == "__main__":
